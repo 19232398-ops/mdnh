@@ -1,8 +1,21 @@
-import React, { useId } from "react";
+import React, { useId, useState } from "react";
 
 export default function MdnhLogo({ className = "w-11 h-11" }) {
   const uid = useId().replace(/:/g, "");
   const archId = `mdnh-arch-${uid}`;
+  const [imgError, setImgError] = useState(false);
+
+  if (!imgError) {
+    return (
+      <img
+        src="/logomdnh.jpeg"
+        alt="Logo Resmi Madrasah Diniyah Nur Hidayah Depok"
+        onError={() => setImgError(true)}
+        className={`${className} object-contain rounded-full bg-white p-0.5 select-none`}
+        draggable={false}
+      />
+    );
+  }
 
   return (
     <svg
