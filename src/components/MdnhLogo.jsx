@@ -14,66 +14,75 @@ export default function MdnhLogo({ className = "w-11 h-11" }) {
       aria-label="Logo Resmi Madrasah Diniyah Nur Hidayah Depok"
     >
       <defs>
-        {/* Busur diperpanjang (radius 67) agar M dan H tidak terpotong di browser mobile */}
-        <path id={archId} d="M 33,122 A 67,67 0 1,1 167,122" />
+        {/* Busur elips lebar mengikuti lereng segi lima kiri dan kanan seperti logo asli */}
+        <path id={archId} d="M 38,119 C 38,44 162,44 162,119" />
       </defs>
 
+      {/* Bingkai Segi Lima Hijau Pekat & Garis Emas Ramping */}
       <polygon
-        points="100,10 190,78 155,186 45,186 10,78"
-        fill="#0C4A24"
-        stroke="#F2B632"
-        strokeWidth="5"
+        points="100,15 190,81 155,187 45,187 10,81"
+        fill="#0B4221"
+        stroke="#F4BE37"
+        strokeWidth="3.2"
         strokeLinejoin="round"
       />
 
+      {/* Teks Melengkung: MADRASAH DINIYAH NUR HIDAYAH */}
       <text
         fill="#FFFFFF"
-        fontSize="9.8"
-        fontWeight="600"
-        letterSpacing="0.7"
-        style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
+        fontSize="10.3"
+        fontWeight="400"
+        letterSpacing="0.85"
+        style={{ fontFamily: "'Times New Roman', Georgia, serif" }}
       >
         <textPath href={`#${archId}`} startOffset="50%" textAnchor="middle">
           MADRASAH DINIYAH NUR HIDAYAH
         </textPath>
       </text>
 
-      <g fill="#F2B632">
-        <rect x="98.8" y="71" width="2.4" height="10" />
-        <circle cx="100" cy="75.5" r="2.2" />
-        <path d="M96.2 63.5 A 4.8 4.8 0 1 0 103.8 63.5 A 3.7 3.7 0 1 1 96.2 63.5 Z" />
-        <polygon points="100,63.2 100.8,65.2 102.9,65.2 101.2,66.4 101.8,68.4 100,67.2 98.2,68.4 98.8,66.4 97.1,65.2 99.2,65.2" />
-        <path d="M100 80 C95 88, 66 93, 66 108 C66 111.5, 67.5 113.5, 69 114.5 Q100 110.5 131 114.5 C132.5 113.5, 134 111.5, 134 108 C134 93, 105 88, 100 80 Z" />
+      {/* Bulan Sabit & Bintang di Dalam Lingkaran Puncak Kubah */}
+      <g fill="#F4BE37">
+        {/* Lingkaran/Cincin Bulan Sabit */}
+        <path d="M 100,66 A 4.3,4.3 0 1,0 100,74.6 A 4.3,4.3 0 1,0 100,66 Z M 100,67.4 A 2.9,2.9 0 1,1 100,73.2 A 2.9,2.9 0 1,1 100,67.4 Z" />
+        {/* Bintang Kecil di Dalam Lingkaran */}
+        <polygon points="100,68.1 100.6,69.5 102,69.6 100.9,70.5 101.2,71.9 100,71.1 98.8,71.9 99.1,70.5 98,69.6 99.4,69.5" />
+        {/* Tiang & Ornamen Tengah */}
+        <rect x="99.1" y="74.2" width="1.8" height="8.5" />
+        <circle cx="100" cy="78" r="1.9" />
+        {/* Kubah Masjid Lebar */}
+        <path d="M 100,81.5 C 96,89 62,93.5 62,110.5 C 62,114.5 63.5,117 65,118.5 Q 100,114 135,118.5 C 136.5,117 138,114.5 138,110.5 C 138,93.5 104,89 100,81.5 Z" />
       </g>
 
+      {/* Kitab / Al-Qur'an Terbuka */}
       <path
-        d="M72 117 Q86 116 100 124.5 Q114 116 128 117 L135 136 Q117 135 100 144 Q83 135 65 136 Z"
+        d="M 71,121.5 Q 85.5,120.5 100,129 Q 114.5,120.5 129,121.5 L 136,140.5 Q 118,139.5 100,148.5 Q 82,139.5 64,140.5 Z"
         fill="#FFFFFF"
       />
       <path
-        d="M63 134 L61 139 Q81 139 100 148.5 Q119 139 139 139 L137 134"
+        d="M 62,138.5 L 60,144 Q 80.5,144 100,153.5 Q 119.5,144 140,144 L 138,138.5"
         stroke="#FFFFFF"
-        strokeWidth="2.2"
+        strokeWidth="2.3"
         strokeLinecap="round"
         strokeLinejoin="round"
         fill="none"
       />
 
+      {/* Pita DEPOK dengan Ujung Kurung Membulat */}
       <path
-        d="M50 165.5 C54 161.5, 58 157, 63 157 L137 157 C142 157, 146 161.5, 150 165.5 C146 169.5, 142 174, 137 174 L63 174 C58 174, 54 169.5, 50 165.5 Z"
+        d="M 55,169 C 55,164.5 60,161 66,161 L 134,161 C 140,161 145,164.5 145,169 C 145,173.5 140,177 134,177 L 66,177 C 60,177 55,173.5 55,169 Z"
         fill="#FFFFFF"
-        stroke="#F2B632"
-        strokeWidth="2"
+        stroke="#F4BE37"
+        strokeWidth="1.8"
       />
       <text
-        x="102.5"
-        y="169.8"
+        x="102.2"
+        y="173.2"
         textAnchor="middle"
-        fill="#0C4A24"
-        fontSize="12.5"
-        fontWeight="700"
-        letterSpacing="4.8"
-        style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
+        fill="#0B4221"
+        fontSize="12.2"
+        fontWeight="600"
+        letterSpacing="4.6"
+        style={{ fontFamily: "'Times New Roman', Georgia, serif" }}
       >
         DEPOK
       </text>
