@@ -710,7 +710,7 @@ export default function App() {
               }}
               className="w-full mt-3 py-3.5 rounded-full bg-[#0C4A24] text-white font-bold text-center shadow-sm transition-all duration-300 active:scale-95 cursor-pointer"
             >
-              Titip Ihsan / Daftar Kelas →
+              Daftar Kelas →
             </button>
           </div>
         </div>
