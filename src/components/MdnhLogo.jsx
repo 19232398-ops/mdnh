@@ -1,16 +1,21 @@
-import React from "react";
+import React, { useId } from "react";
 
 export default function MdnhLogo({ className = "w-11 h-11" }) {
+  const uid = useId().replace(/:/g, "");
+  const archId = `mdnh-arch-${uid}`;
+
   return (
     <svg
       viewBox="0 0 200 200"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
+      role="img"
       aria-label="Logo Resmi Madrasah Diniyah Nur Hidayah Depok"
     >
       <defs>
-        <path id="mdnh-arch-text" d="M 37,118 A 63,63 0 1,1 163,118" />
+        {/* Busur diperpanjang (radius 67) agar M dan H tidak terpotong di browser mobile */}
+        <path id={archId} d="M 33,122 A 67,67 0 1,1 167,122" />
       </defs>
 
       <polygon
@@ -23,12 +28,12 @@ export default function MdnhLogo({ className = "w-11 h-11" }) {
 
       <text
         fill="#FFFFFF"
-        fontSize="10.2"
+        fontSize="9.8"
         fontWeight="600"
-        letterSpacing="0.8"
+        letterSpacing="0.7"
         style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
       >
-        <textPath href="#mdnh-arch-text" startOffset="50%" textAnchor="middle">
+        <textPath href={`#${archId}`} startOffset="50%" textAnchor="middle">
           MADRASAH DINIYAH NUR HIDAYAH
         </textPath>
       </text>
