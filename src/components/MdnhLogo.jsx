@@ -14,8 +14,8 @@ export default function MdnhLogo({ className = "w-11 h-11" }) {
       aria-label="Logo Resmi Madrasah Diniyah Nur Hidayah Depok"
     >
       <defs>
-        {/* Busur teks mengikuti lengkungan logo asli */}
-        <path id={archId} d="M 38,117 A 62,62 0 1,1 162,117" />
+        {/* Busur diperpanjang sampai y=123 agar huruf M dan H tidak pernah terpotong */}
+        <path id={archId} d="M 35,123 A 65,65 0 1,1 165,123" />
       </defs>
 
       {/* Segi Lima Hijau Tua Pekat dengan Garis Tepi Emas */}
@@ -36,10 +36,10 @@ export default function MdnhLogo({ className = "w-11 h-11" }) {
         strokeLinejoin="round"
       />
 
-      {/* Tulisan Melengkung: MADRASAH DINIYAH NUR HIDAYAH */}
+      {/* Tulisan Melengkung Utuh: MADRASAH DINIYAH NUR HIDAYAH */}
       <text
         fill="#FFFFFF"
-        fontSize="10.4"
+        fontSize="10.2"
         fontWeight="400"
         letterSpacing="0.85"
         style={{ fontFamily: "'Times New Roman', Georgia, serif" }}
@@ -49,17 +49,17 @@ export default function MdnhLogo({ className = "w-11 h-11" }) {
         </textPath>
       </text>
 
-      {/* Bulan Sabit Terbuka, Bintang & Kubah Masjid Emas */}
+      {/* Bulan Sabit Terbuka, Bintang & Kubah Masjid Kokoh Sesuai Logo Asli */}
       <g fill="#F4BE37">
         {/* Bulan Sabit Menghadap Atas */}
-        <path d="M 96.3,65.2 A 4.4,4.4 0 1,0 103.7,65.2 A 3.4,3.4 0 1,1 96.3,65.2 Z" />
+        <path d="M 96.3,63.2 A 4.4,4.4 0 1,0 103.7,63.2 A 3.4,3.4 0 1,1 96.3,63.2 Z" />
         {/* Bintang di Dalam Lengkungan Bulan */}
-        <polygon points="100,64.8 100.6,66.4 102.3,66.5 101,67.5 101.4,69.1 100,68.2 98.6,69.1 99,67.5 97.7,66.5 99.4,66.4" />
+        <polygon points="100,62.8 100.6,64.4 102.3,64.5 101,65.5 101.4,67.1 100,66.2 98.6,67.1 99,65.5 97.7,64.5 99.4,64.4" />
         {/* Tiang & Ornamen Tengah */}
-        <rect x="99.1" y="71.6" width="1.8" height="8.5" />
-        <circle cx="100" cy="75.5" r="2" />
-        {/* Kubah Masjid Tinggi & Proporsional */}
-        <path d="M 100,79.5 C 96.5,87.5 62,92 62,108.5 C 62,114.5 63.5,118 65.5,120.5 Q 100,113.5 134.5,120.5 C 136.5,118 138,114.5 138,108.5 C 138,92 103.5,87.5 100,79.5 Z" />
+        <rect x="99" y="69.5" width="2" height="9" />
+        <circle cx="100" cy="73.5" r="2.1" />
+        {/* Kubah Masjid Berdinding Tegak & Bahu Bulat Penuh */}
+        <path d="M 100,77.5 C 97,85 62,88.5 62,104 L 62,113.5 C 62,116.5 63.5,119 65.5,121 Q 100,113.5 134.5,121 C 136.5,119 138,116.5 138,113.5 L 138,104 C 138,88.5 103,85 100,77.5 Z" />
       </g>
 
       {/* Kitab / Al-Qur'an Terbuka */}
