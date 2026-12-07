@@ -1268,7 +1268,7 @@ export default function App() {
                   </svg>
                 </div>
                 <h3 className="text-lg sm:text-xl font-bold text-[#14301D]">
-                  Hubungi via WhatsApp
+                  Hubungi via WhatsApp dan Email
                 </h3>
                 <p className="text-xs sm:text-sm text-[#14301D]/75 leading-relaxed">
                   Untuk pertanyaan mengenai jadwal kelas harian, pendaftaran
