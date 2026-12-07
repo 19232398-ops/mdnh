@@ -47,6 +47,7 @@ const SITE_CONTENT = {
     "Gedung Al Azhar Yayasan Nur Hidayah Depok, Jl. Bukit Pasir RT 01 RW 12, Kel. Pasir Gunung Selatan, Kec. Cimanggis, Depok",
   contact_whatsapp_display: "0852-8248-4026",
   contact_whatsapp_number: "6285282484026",
+  contact_email: "madrasah.nhd@gmail.com",
   contact_instagram: "@mdnh.official",
   contact_instagram_url:
     "https://www.instagram.com/mdnh.official?cnvx=emg2a2Z0bngzOTR1",
@@ -1273,12 +1274,23 @@ export default function App() {
                   Untuk pertanyaan mengenai jadwal kelas harian, pendaftaran
                   santri anak maupun kelas dewasa, serta titip Ihsan.
                 </p>
-                <p className="text-base sm:text-lg font-bold text-[#0C4A24] pt-1">
-                  {SITE_CONTENT.contact_whatsapp_display}
-                </p>
+                <div className="pt-1 space-y-1">
+                  <p className="text-base sm:text-lg font-bold text-[#0C4A24]">
+                    {SITE_CONTENT.contact_whatsapp_display}
+                  </p>
+                  <p className="text-xs sm:text-sm text-[#14301D]/75">
+                    Email:{" "}
+                    <a
+                      href={`mailto:${SITE_CONTENT.contact_email}`}
+                      className="font-semibold text-[#0C4A24] underline hover:text-[#14301D] transition"
+                    >
+                      {SITE_CONTENT.contact_email}
+                    </a>
+                  </p>
+                </div>
               </div>
 
-              <div className="pt-6">
+              <div className="pt-6 space-y-2.5">
                 <a
                   href={baseWhatsappUrl}
                   target="_blank"
@@ -1286,6 +1298,12 @@ export default function App() {
                   className="block w-full py-3.5 px-5 rounded-2xl bg-[#F7F1E6] text-[#0C4A24] font-bold text-sm text-center transition-all duration-300 ease-out hover:bg-[#0C4A24] hover:text-white active:scale-95"
                 >
                   Chat Sekarang →
+                </a>
+                <a
+                  href={`mailto:${SITE_CONTENT.contact_email}`}
+                  className="block w-full py-3 px-5 rounded-2xl border border-[#0C4A24]/15 text-[#0C4A24] font-semibold text-xs sm:text-sm text-center transition-all duration-300 ease-out hover:border-[#0C4A24] hover:bg-[#F7F1E6]/60 active:scale-95"
+                >
+                  Kirim Email Resmi →
                 </a>
               </div>
             </div>
@@ -1371,7 +1389,7 @@ export default function App() {
                   mulai dari awal bersama Abi, Umi, dan Kakak-kakak.
                 </p>
                 <p className="text-xs sm:text-sm font-bold text-[#0C4A24] pt-1">
-                  Athfal • Tamhidi • Muntadhi • Mumtaz • Tahsin Dewasa
+                  Athfal • Tamhidi • Mubtadhi • Mutamayaiz • Tahsin Dewasa
                 </p>
               </div>
 
@@ -1491,6 +1509,15 @@ export default function App() {
                   className="underline hover:text-[#A8D13F] transition"
                 >
                   {SITE_CONTENT.contact_whatsapp_display}
+                </a>
+              </p>
+              <p className="text-xs sm:text-sm text-[#EFE6D6]/85">
+                Email:{" "}
+                <a
+                  href={`mailto:${SITE_CONTENT.contact_email}`}
+                  className="underline hover:text-[#A8D13F] transition"
+                >
+                  {SITE_CONTENT.contact_email}
                 </a>
               </p>
               <p className="text-xs sm:text-sm text-[#EFE6D6]/85">
@@ -1652,7 +1679,7 @@ export default function App() {
                       {idx + 1}. Pendaftaran {prog.title} ({prog.schedule})
                     </option>
                   ))}
-                  <option value="konsultasi">6.konsultasi</option>
+                  <option value="Konsultasi">6. Konsultasi</option>
                 </select>
               </div>
 
