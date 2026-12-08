@@ -85,7 +85,7 @@ export default function AdminLogin({ onLoginSuccess, onBackToWeb }) {
               type="email"
               required
               autoComplete="email"
-              placeholder="admin@mdnh.or.id"
+              placeholder="Masukkan email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               className="w-full px-4 py-3 rounded-xl bg-white border border-[#0C4A24]/20 focus:outline-none focus:border-[#0C4A24]"
